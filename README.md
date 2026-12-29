@@ -82,3 +82,7 @@ streamlit run app.py
 
 Madhusudan
 
+## Application Preview
+
+![LangGraph Gemini Chatbot](screenshots/chatbot-demo.png)
+
